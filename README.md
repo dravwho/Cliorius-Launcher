@@ -39,7 +39,7 @@ roughly 1–2 GB of free space required).
 - **Backup & restore** — export a whole instance or a single world as `.zip`.
 - **World manager** — inspect, back up and delete worlds.
 - **Crash viewer** — reads the last crash and suggests a one-tap fix.
-- **Security** — app PIN lock, session list, logout all sessions.
+- **Security** — app PIN lock, session list, log out all sessions.
 - **20 UI languages** — change the whole launcher language from Settings.
 - **Login** — Microsoft, Ely.by / Yggdrasil (authlib-injector), and offline accounts.
 
